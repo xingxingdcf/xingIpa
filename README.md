@@ -19,8 +19,7 @@ https://raw.githubusercontent.com/xingxingdcf/xingIpa/main/source.json
 
 | 应用 | 上游仓库 | 说明 |
 | --- | --- | --- |
-| LiveContainer | LiveContainer/LiveContainer | 跟踪 nightly（官方建议） |
-| LiveContainer + SideStore | LiveContainer/LiveContainer | 内置 SideStore 版，跟踪 nightly |
+| LiveContainer | LiveContainer/LiveContainer | 跟踪 nightly（官方建议）；与内置 SideStore 版包名相同，源里只能放一个，保留单独版 |
 | SideStore | SideStore/SideStore | 只跟踪正式版 |
 | StikDebug | StikDebug/StikDebug | JIT 开启器 |
 | Henge | Leviidev/Henge | iPhone / iPad 上跑 macOS |

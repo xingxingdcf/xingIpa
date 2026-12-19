@@ -1,1 +1,116 @@
-{"apps":[{"assetPattern":"^LiveContainer\\.ipa$","category":"utilities","description":"iOS 应用启动器，在容器内运行 IPA，不占免费账号 3 个应用名额。官方已标注稳定版过时、建议用 nightly，所以这里跟踪 nightly。单独版需 SideStore 0.6.2+ 或 AltStore 2.2.1+ 安装。","developerName":"LiveContainer","includePrerelease":true,"name":"LiveContainer","repo":"LiveContainer/LiveContainer","subtitle":"在容器里运行 IPA，不占 3 个应用名额","tintColor":"#3B82F6"},{"assetPattern":"^LiveContainer\\+SideStore\\.ipa$","category":"utilities","description":"内置 SideStore 的 LiveContainer 二合一版，需用 Impactor / iloader 等工具首次安装。跟踪 nightly。","developerName":"LiveContainer","includePrerelease":true,"name":"LiveContainer + SideStore","repo":"LiveContainer/LiveContainer","subtitle":"内置 SideStore 的 LiveContainer","tintColor":"#2563EB"},{"assetPattern":"^SideStore\\.ipa$","category":"utilities","description":"AltStore 的分支，初次设置后可在 iPhone / iPad 本机安装和刷新应用，不需要电脑。只跟踪正式版。","developerName":"SideStore","includePrerelease":false,"name":"SideStore","repo":"SideStore/SideStore","subtitle":"不用电脑的侧载与续签工具","tintColor":"#7C3AED"},{"assetPattern":"^StikDebug-.*\\.ipa$","category":"developer","description":"iOS 17.4+ 本机调试器与 JIT 开启器，需要 get-task-allow 权限和配对文件。3.3.0 起改用 sing-box MT 回环，不再需要 LocalDevVPN。","developerName":"StikDebug","includePrerelease":false,"name":"StikDebug","repo":"StikDebug/StikDebug","subtitle":"本机调试器 / JIT 开启器","tintColor":"#059669"},{"assetPattern":"^Henge\\.ipa$","category":"utilities","description":"在 iPhone / iPad 上运行 macOS 的模拟器，自研 JIT / MMU。需要 iOS 17+、A14 / M1 或更新芯片和约 43GB 空间，大内存需要 increased-memory-limit 权限。","developerName":"Leviidev","includePrerelease":false,"name":"Henge","repo":"Leviidev/Henge","subtitle":"在 iPhone / iPad 上跑 macOS","tintColor":"#0F766E"},{"assetPattern":"^S2Arm\\.ipa$","category":"games","description":"把 Switch 游戏构建后在 iOS 上原生运行的通用壳，壳与游戏分离、逐款导入。需要自己的游戏文件和 prod.keys。只跟踪正式版，鸿蒙测试包不会进来。","developerName":"jhaizhou-ops","includePrerelease":false,"name":"S2Arm","repo":"jhaizhou-ops/S2Arm","subtitle":"Switch 游戏通用壳，逐款导入","tintColor":"#DC2626"},{"assetPattern":"^Feather\\.ipa$","category":"utilities","description":"在 iOS 本机导入证书签名并安装 IPA 的工具，支持添加 AltStore 格式软件源。","developerName":"claration","includePrerelease":false,"name":"Feather","repo":"claration/Feather","subtitle":"本机 IPA 签名与安装工具","tintColor":"#DB2777"},{"assetPattern":"^Seal\\.ipa$","category":"utilities","description":"iOS IPA 管理、自签、安装与续签工具。","developerName":"imylhbot","disabledReason":"Seal 没有正式 Release，靠 GitHub Actions 构建产物分发，没有可直链的 IPA，暂时无法进源；等它发 Release 或找到直链再启用。","enabled":false,"includePrerelease":false,"name":"Seal","repo":"imylhbot/MJorb","subtitle":"IPA 管理、自签与续签","tintColor":"#4F46E5"},{"assetPattern":"\\.ipa$","category":"games","description":"在电脑上把 Switch 游戏构建成 iOS 应用的工具。","developerName":"LNPANDY","disabledReason":"NX2Apple 发布的是 Mac / Windows 构建器，没有现成的 iOS IPA，壳要自己构建导出，所以不进源。","enabled":false,"includePrerelease":false,"name":"NX2Apple","repo":"LNPANDY/NX2Apple","subtitle":"Switch 游戏构建器（电脑端）","tintColor":"#EA580C"}],"source":{"description":"收录我日常用的 iOS 侧载 / JIT / 签名工具，版本数据每天 0 点（北京时间）自动从各项目官方 GitHub Release 同步，IPA 直链指向官方发布，不重新打包。名字和头像后续可改，改 config.json 即可。","name":"xingIpa","repository":"xingxingdcf/xingIpa","subtitle":"xing 收集的侧载工具源","tintColor":"#D97706"}}
+{
+  "apps": [
+    {
+      "assetPattern": "^LiveContainer\\.ipa$",
+      "category": "utilities",
+      "description": "iOS 应用启动器，在容器内运行 IPA，不占免费账号 3 个应用名额。官方已标注稳定版过时、建议用 nightly，所以这里跟踪 nightly。单独版需 SideStore 0.6.2+ 或 AltStore 2.2.1+ 安装。",
+      "developerName": "LiveContainer",
+      "includePrerelease": true,
+      "name": "LiveContainer",
+      "repo": "LiveContainer/LiveContainer",
+      "subtitle": "在容器里运行 IPA，不占 3 个应用名额",
+      "tintColor": "#3B82F6"
+    },
+    {
+      "assetPattern": "^LiveContainer\\+SideStore\\.ipa$",
+      "category": "utilities",
+      "description": "内置 SideStore 的 LiveContainer 二合一版，需用 Impactor / iloader 等工具首次安装。跟踪 nightly。",
+      "developerName": "LiveContainer",
+      "includePrerelease": true,
+      "name": "LiveContainer + SideStore",
+      "repo": "LiveContainer/LiveContainer",
+      "subtitle": "内置 SideStore 的 LiveContainer",
+      "tintColor": "#2563EB",
+      "enabled": false,
+      "disabledReason": "与 LiveContainer 单独版包名相同（com.kdt.livecontainer），AltStore 源里不能有两个相同包名，保留单独版；需要二合一版时把这一条启用、把单独版禁用即可切换。"
+    },
+    {
+      "assetPattern": "^SideStore\\.ipa$",
+      "category": "utilities",
+      "description": "AltStore 的分支，初次设置后可在 iPhone / iPad 本机安装和刷新应用，不需要电脑。只跟踪正式版。",
+      "developerName": "SideStore",
+      "includePrerelease": false,
+      "name": "SideStore",
+      "repo": "SideStore/SideStore",
+      "subtitle": "不用电脑的侧载与续签工具",
+      "tintColor": "#7C3AED"
+    },
+    {
+      "assetPattern": "^StikDebug-.*\\.ipa$",
+      "category": "developer",
+      "description": "iOS 17.4+ 本机调试器与 JIT 开启器，需要 get-task-allow 权限和配对文件。3.3.0 起改用 sing-box MT 回环，不再需要 LocalDevVPN。",
+      "developerName": "StikDebug",
+      "includePrerelease": false,
+      "name": "StikDebug",
+      "repo": "StikDebug/StikDebug",
+      "subtitle": "本机调试器 / JIT 开启器",
+      "tintColor": "#059669"
+    },
+    {
+      "assetPattern": "^Henge\\.ipa$",
+      "category": "utilities",
+      "description": "在 iPhone / iPad 上运行 macOS 的模拟器，自研 JIT / MMU。需要 iOS 17+、A14 / M1 或更新芯片和约 43GB 空间，大内存需要 increased-memory-limit 权限。",
+      "developerName": "Leviidev",
+      "includePrerelease": false,
+      "name": "Henge",
+      "repo": "Leviidev/Henge",
+      "subtitle": "在 iPhone / iPad 上跑 macOS",
+      "tintColor": "#0F766E"
+    },
+    {
+      "assetPattern": "^S2Arm\\.ipa$",
+      "category": "games",
+      "description": "把 Switch 游戏构建后在 iOS 上原生运行的通用壳，壳与游戏分离、逐款导入。需要自己的游戏文件和 prod.keys。只跟踪正式版，鸿蒙测试包不会进来。",
+      "developerName": "jhaizhou-ops",
+      "includePrerelease": false,
+      "name": "S2Arm",
+      "repo": "jhaizhou-ops/S2Arm",
+      "subtitle": "Switch 游戏通用壳，逐款导入",
+      "tintColor": "#DC2626"
+    },
+    {
+      "assetPattern": "^Feather\\.ipa$",
+      "category": "utilities",
+      "description": "在 iOS 本机导入证书签名并安装 IPA 的工具，支持添加 AltStore 格式软件源。",
+      "developerName": "claration",
+      "includePrerelease": false,
+      "name": "Feather",
+      "repo": "claration/Feather",
+      "subtitle": "本机 IPA 签名与安装工具",
+      "tintColor": "#DB2777"
+    },
+    {
+      "assetPattern": "^Seal\\.ipa$",
+      "category": "utilities",
+      "description": "iOS IPA 管理、自签、安装与续签工具。",
+      "developerName": "imylhbot",
+      "disabledReason": "Seal 没有正式 Release，靠 GitHub Actions 构建产物分发，没有可直链的 IPA，暂时无法进源；等它发 Release 或找到直链再启用。",
+      "enabled": false,
+      "includePrerelease": false,
+      "name": "Seal",
+      "repo": "imylhbot/MJorb",
+      "subtitle": "IPA 管理、自签与续签",
+      "tintColor": "#4F46E5"
+    },
+    {
+      "assetPattern": "\\.ipa$",
+      "category": "games",
+      "description": "在电脑上把 Switch 游戏构建成 iOS 应用的工具。",
+      "developerName": "LNPANDY",
+      "disabledReason": "NX2Apple 发布的是 Mac / Windows 构建器，没有现成的 iOS IPA，壳要自己构建导出，所以不进源。",
+      "enabled": false,
+      "includePrerelease": false,
+      "name": "NX2Apple",
+      "repo": "LNPANDY/NX2Apple",
+      "subtitle": "Switch 游戏构建器（电脑端）",
+      "tintColor": "#EA580C"
+    }
+  ],
+  "source": {
+    "description": "收录我日常用的 iOS 侧载 / JIT / 签名工具，版本数据每天 0 点（北京时间）自动从各项目官方 GitHub Release 同步，IPA 直链指向官方发布，不重新打包。名字和头像后续可改，改 config.json 即可。",
+    "name": "xingIpa",
+    "repository": "xingxingdcf/xingIpa",
+    "subtitle": "xing 收集的侧载工具源",
+    "tintColor": "#D97706"
+  }
+}

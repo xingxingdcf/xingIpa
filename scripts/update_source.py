@@ -274,6 +274,16 @@ def main():
                 apps.append(previous[cfg["name"]])
                 print(f"     kept previous entry for {cfg['name']}")
 
+    seen_bundles = set()
+    deduped = []
+    for app in apps:
+        if app["bundleIdentifier"] in seen_bundles:
+            print(f"skip duplicate bundle id {app['bundleIdentifier']} ({app['name']})")
+            continue
+        seen_bundles.add(app["bundleIdentifier"])
+        deduped.append(app)
+    apps = deduped
+
     if not apps:
         print("no apps built; leaving source.json untouched", file=sys.stderr)
         return 1
@@ -284,7 +294,7 @@ def main():
         "description": src_cfg.get("description", ""),
         "iconURL": f"https://raw.githubusercontent.com/{repo_full}/main/icon.png",
         "tintColor": src_cfg.get("tintColor", "#3B82F6"),
-        "featuredApps": [a["bundleIdentifier"] for a in apps[:5]],
+        "featuredApps": list(dict.fromkeys(a["bundleIdentifier"] for a in apps))[:5],
         "apps": apps,
         "news": [],
     }
