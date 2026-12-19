@@ -32,7 +32,7 @@ NX2Apple（发布的是电脑端构建器，没有现成 iOS IPA）。
 
 ## 怎么更新
 
-每天 **0 点（北京时间）** GitHub Actions 自动跑 `scripts/update_source.py`：
+每 **12 小时（北京时间 0 点和 12 点）** GitHub Actions 自动跑 `scripts/update_source.py`：
 去每个上游仓库的官方 Release 拉最新 IPA，包名、版本、构建号、最低系统、
 隐私权限和 entitlements 都从 IPA 本身读取，再生成 `source.json`。
 IPA 下载直链始终指向官方发布，本仓库不重新打包、不托管 IPA。
