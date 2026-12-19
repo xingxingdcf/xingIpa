@@ -1,0 +1,540 @@
+{
+  "name": "xingIpa",
+  "subtitle": "xing 收集的侧载工具源",
+  "description": "收录我日常用的 iOS 侧载 / JIT / 签名工具，版本数据每天 0 点（北京时间）自动从各项目官方 GitHub Release 同步，IPA 直链指向官方发布，不重新打包。名字和头像后续可改，改 config.json 即可。",
+  "iconURL": "https://raw.githubusercontent.com/xingxingdcf/xingIpa/main/icon.png",
+  "tintColor": "#D97706",
+  "featuredApps": [
+    "com.kdt.livecontainer",
+    "com.kdt.livecontainer",
+    "com.SideStore.SideStore",
+    "com.stik.stikdebug",
+    "com.henge.app"
+  ],
+  "apps": [
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "在容器里运行 IPA，不占 3 个应用名额",
+      "localizedDescription": "iOS 应用启动器，在容器内运行 IPA，不占免费账号 3 个应用名额。官方已标注稳定版过时、建议用 nightly，所以这里跟踪 nightly。单独版需 SideStore 0.6.2+ 或 AltStore 2.2.1+ 安装。",
+      "iconURL": "https://github.com/LiveContainer.png?size=256",
+      "tintColor": "#3B82F6",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.8.16",
+          "buildVersion": "3.8.16",
+          "date": "2026-12-18",
+          "localizedDescription": "**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "size": 3073366,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17",
+          "localizedDescription": "# ⚠️This build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n# New Features\r\n\r\n## S",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.7.2",
+          "buildVersion": "3.7.2",
+          "date": "2026-02-27",
+          "localizedDescription": "> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see [3.7.0 release note](https://github.co",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer.ipa",
+          "size": 4523860,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.7.0",
+          "buildVersion": "3.7.0",
+          "date": "2026-02-19",
+          "localizedDescription": "# LiveContainer 3.7.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> We recommend installing LiveContainer + SideStore using [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\nHappy Spring Festival / Lunar New Year! After six months of development, we’re excited to release **LiveContainer 3.7.0**. This update introduces several powerful new features, including the Launch",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer.ipa",
+          "size": 4521039,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.6.1",
+          "buildVersion": "3.6.1",
+          "date": "2025-08-19",
+          "localizedDescription": "# ⚠️This version ⚠️REQUIRES⚠️ SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see [3.6.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.0).\r\n\r\n- Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760  \r\n- Fixed a bug where window controls could appear behind the status bar if the app was terminated while in full-screen mode with the dock hidden. Fixes #742  \r\n-",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer.ipa",
+          "size": 4232092,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NFCReaderUsageDescription": "The guest app is requesting for this permission.",
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      }
+    },
+    {
+      "name": "LiveContainer + SideStore",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "内置 SideStore 的 LiveContainer",
+      "localizedDescription": "内置 SideStore 的 LiveContainer 二合一版，需用 Impactor / iloader 等工具首次安装。跟踪 nightly。",
+      "iconURL": "https://github.com/LiveContainer.png?size=256",
+      "tintColor": "#2563EB",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.8.16",
+          "buildVersion": "3.8.16",
+          "date": "2026-12-18",
+          "localizedDescription": "**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22029601,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17",
+          "localizedDescription": "# ⚠️This build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n# New Features\r\n\r\n## S",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa",
+          "size": 35403538,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.7.2",
+          "buildVersion": "3.7.2",
+          "date": "2026-02-27",
+          "localizedDescription": "> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see [3.7.0 release note](https://github.co",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa",
+          "size": 34811049,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.7.0",
+          "buildVersion": "3.7.0",
+          "date": "2026-02-19",
+          "localizedDescription": "# LiveContainer 3.7.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> We recommend installing LiveContainer + SideStore using [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\nHappy Spring Festival / Lunar New Year! After six months of development, we’re excited to release **LiveContainer 3.7.0**. This update introduces several powerful new features, including the Launch",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer%2BSideStore.ipa",
+          "size": 36613311,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.6.1",
+          "buildVersion": "3.6.1",
+          "date": "2025-08-19",
+          "localizedDescription": "# ⚠️This version ⚠️REQUIRES⚠️ SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see [3.6.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.0).\r\n\r\n- Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760  \r\n- Fixed a bug where window controls could appear behind the status bar if the app was terminated while in full-screen mode with the dock hidden. Fixes #742  \r\n-",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer%2BSideStore.ipa",
+          "size": 36223272,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NFCReaderUsageDescription": "The guest app is requesting for this permission.",
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      }
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore",
+      "subtitle": "不用电脑的侧载与续签工具",
+      "localizedDescription": "AltStore 的分支，初次设置后可在 iPhone / iPad 本机安装和刷新应用，不需要电脑。只跟踪正式版。",
+      "iconURL": "https://github.com/SideStore.png?size=256",
+      "tintColor": "#7C3AED",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.7.0-20260911.328+6032424a",
+          "buildVersion": "0700",
+          "date": "2026-09-15",
+          "localizedDescription": "## Build Info\r\n\r\nBuilt at (UTC): `Fri Sep 11 21:25:58 2026`\r\nBuilt at (UTC date): `2026-09-11`\r\nCommit SHA: `6032424a0e56c1c319762e786099bdd9186a238b`\r\nVersion: `0.7.0-20260911.328+6032424a`\r\n\r\n#### What's Changed:\r\n- **fixes for 503 during sign-in**: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\r\n\r\n#### Full Changelog: [0.6.4...0.7.0-alpha](https://github.com/SideStore/SideStore/compare/0.6.4...0.7.0-alpha)",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+          "size": 27770821,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.6.4",
+          "buildVersion": "0604",
+          "date": "2026-09-09",
+          "localizedDescription": "# :x: DO NOT USE SIGN-IN IS BROKEN ON 0.6.4 AND BEFORE\r\n\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Wed Sep 09 17:59:46 2026`\r\nBuilt at (UTC date): `2026-09-09`\r\nCommit SHA: `f93a95c079057090bea355453ef24f6e8668dfa9`\r\nVersion: `0.6.4`\r\n\r\n#### What's Changed:\r\n- **Developer Portal in Settings**: Manage your Apple Developer App IDs, Provisioning Profiles, Certificates, Devices, and App Groups directly inside the app for both paid and free team types.\r\n- **Manual Profile Creation**: Paid developer accounts can now create manual profiles on app without having to reach developer portal.\r\n- **Certificate ",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
+          "size": 27609918,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.6.3",
+          "buildVersion": "0603",
+          "date": "2026-05-05",
+          "localizedDescription": "# ⚠️**Please Reinstall With [iloader](https://iloader.app/)**⚠️\r\nIf you have updated to iOS 26.4+ and are receiving VPN errors.\r\n## What's Changed\r\n* Small fixes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1020\r\n* Fix expired Discord link in README.md by @Or3nges in https://github.com/SideStore/SideStore/pull/1101\r\n* Update error codes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1078\r\n* LocalDevVPN by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1126\r\n* Sources: Update/Remove Sources from Trusted Sources by @CelloSerenity in https://gi",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+          "size": 28632252,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.6.2",
+          "buildVersion": "0602",
+          "date": "2025-07-01",
+          "localizedDescription": "## Build Info\r\nBuilt at (UTC): `Tue Jul  1 01:20:17 2025`\r\nBuilt at (UTC date): `2025-07-01`\r\nCommit SHA: `685d9567752c6b7396304f8b64f0f713f52cf936`\r\nVersion: `0.6.2`\r\n\r\n## What's Changed\r\n* Rebase 2.0 wip by @nythepegasus in https://github.com/SideStore/SideStore/pull/794\r\n* [Refresh]: Remove install stuffs from refresh since in refresh should only renew provisioning profiles by @mahee96 in https://github.com/SideStore/SideStore/pull/846\r\n* [Settings]: Fix: DisableAppLimit switch reverting back to off state even if on iOS where sparseRestore is not patched yet by @mahee96 in https://github.co",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.2/SideStore.ipa",
+          "size": 28873303,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.6.1",
+          "buildVersion": "0601",
+          "date": "2025-04-09",
+          "localizedDescription": "## Changelog\r\n\r\nIt's spring already? Here's a new update that should fix migration issues from 0.5.9/0.5.10 and an expiration bug. Happy sideloading!\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Wed Apr  9 05:11:28 2025`\r\nBuilt at (UTC date): `2025-04-09`\r\nCommit SHA: `2b71c36ace946bdcc39fe02918a0da71ff91016c`\r\nVersion: `0.6.1`\r\n\r\n## What's Changed\r\n* fix: typo in hasUpdate comparison by @l2dy in https://github.com/SideStore/SideStore/pull/900\r\n* Update SettingsViewController.swift by @neoarz in https://github.com/SideStore/SideStore/pull/915\r\n* Fixes for migration issues when migrating from 0.5.9 to ",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa",
+          "size": 26436952,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.siri",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "SideStore can use local network access to discover Bonjour (mDNS) services on your network. This is not required for core functionality."
+        }
+      }
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "本机调试器 / JIT 开启器",
+      "localizedDescription": "iOS 17.4+ 本机调试器与 JIT 开启器，需要 get-task-allow 权限和配对文件。3.3.0 起改用 sing-box MT 回环，不再需要 LocalDevVPN。",
+      "iconURL": "https://github.com/StikDebug.png?size=256",
+      "tintColor": "#059669",
+      "category": "developer",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "localizedDescription": "* Yet another loopback VPN migration\r\n* Proper Apple TV support\r\n* Misc fixes, including #507\r\n\r\n## What's Changed\r\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n## New Contributors\r\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "- Migrate off LocalDevVPN to sing-box MT. Note: sing-box removed their loopback functionality, sorry for the interruption while we find another course of action. There are still loopbacks out there but we don't want to draw attention to any and get them termed or anything\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.2.2",
+          "buildVersion": "1",
+          "date": "2026-11-08",
+          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.2.1",
+          "buildVersion": "1",
+          "date": "2026-11-07",
+          "localizedDescription": "- More error cleanup\r\n- Chinese (Simplified) localization\r\n- Kill processes via name via url scheme\r\n- FYI- StikDebug now requires Xcode 27+\n\n## What's Changed\n* Added Chinese localization by @jlj1102 in https://github.com/StikDebug/StikDebug/pull/494\n\n## New Contributors\n* @jlj1102 made their first contribution in https://github.com/StikDebug/StikDebug/pull/494\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.0...3.2.1",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.1/StikDebug-3.2.1.ipa",
+          "size": 16924629,
+          "minOSVersion": "17.4"
+        },
+        {
+          "version": "3.2.0",
+          "buildVersion": "1",
+          "date": "2026-10-30",
+          "localizedDescription": "## What's Changed\r\n* Adds on-device pairing file creation and management for the local device, as well as external devices (Apple TV included)\r\n* Error cleanup\r\n* Fixes some connection issues\r\n* Prevent stale legacy pairing files overriding fresh imports by @mvanhorn in https://github.com/StikDebug/StikDebug/pull/479\r\n* Revert \"Prevent stale legacy pairing files overriding fresh imports\" by @CelloSerenity in https://github.com/StikDebug/StikDebug/pull/486\r\n* fix: release the route when playback finishes so a new spot can be set by @OpenUmar in https://github.com/StikDebug/StikDebug/pull/490\r\n*",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.0/StikDebug-3.2.0.ipa",
+          "size": 16818331,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "StikDebug needs access to devices on your local network so it can connect to the targets you add to the Device Library.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection.",
+          "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection."
+        }
+      }
+    },
+    {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "subtitle": "在 iPhone / iPad 上跑 macOS",
+      "localizedDescription": "在 iPhone / iPad 上运行 macOS 的模拟器，自研 JIT / MMU。需要 iOS 17+、A14 / M1 或更新芯片和约 43GB 空间，大内存需要 increased-memory-limit 权限。",
+      "iconURL": "https://github.com/Leviidev.png?size=256",
+      "tintColor": "#0F766E",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "101",
+          "date": "2026-11-10",
+          "localizedDescription": "## What's new?\n- macOS Sonoma 14.6.1 and Ventura 13.6 in the Install tab: smaller downloads (14.1 and 12.3 GB) for devices short on storage\n- Sonoma's and Ventura's graphics drivers work with Henge, including Sonoma's moving wallpaper and video, without green bands\n- A light theme: Settings › Appearance picks System, Light or Dark (the session stays dark while a Mac runs)\n- The screen is a Magic Trackpad 2 to the Mac: macOS's own gestures, tap and hold clicks, and optional volume-button clicks (#54)\n- macOS downloads go on after Henge is closed or killed, and a trash button deletes a downloade",
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "size": 9036911,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.2.0",
+          "buildVersion": "100",
+          "date": "2026-11-07",
+          "localizedDescription": "## What's new?\n- macOS 27 (Golden Gate) installs and runs, as well as macOS Sequoia\n- Choose your Mac's memory, anywhere from 1 to 16 GB\n- Put the Mac on an external display over USB-C, on iOS 27 and on iOS 17-26\n- A bit faster: guest memory lookups were reworked, and macOS 27's constant TLB flushes no longer wipe every app's entries\n- Settings > Performance: refresh rate (60 Hz, or 120 Hz with ProMotion), faster disk writes, quicker wake from idle, superblocks (experimental) and a 1 GB or 1.5 GB code cache (experimental)\n- Colours fixed: macOS no longer looks washed out, and the iPad's P3 scr",
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.2/Henge.ipa",
+          "size": 8880854,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-11-06",
+          "localizedDescription": "## What's new?\nThe first release of Henge: macOS on your iPhone and iPad, installed right on the device with no Mac needed.\n\n## Confirmed Working\nmacOS Sequoia 15.6.1 - installs and boots on an iPhone 17 Pro, lock screen in about 15 seconds\nSafari\nDiscord - install, log in, send messages\nClipboard and file sharing between the iPhone and macOS\n\niPad support is new and hasn't run on a real iPad yet.\n\n## Installation\nSideload Henge.ipa with SideStore or AltStore, or install Henge.tipa with TrollStore or TrollStore Lite. Enable JIT, open the Install tab and install macOS. Needs iOS 17 or later, an",
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.1/Henge.ipa",
+          "size": 8761298,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "dynamic-codesigning",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Henge can use the volume buttons as the trackpad's mouse buttons. Receiving those presses needs the camera active; no video is recorded, saved or shown.",
+          "NSLocalNetworkUsageDescription": "Henge uses the local network to pair with this iPhone for JIT, without a computer."
+        }
+      }
+    },
+    {
+      "name": "S2Arm",
+      "bundleIdentifier": "io.s2arm.games",
+      "developerName": "jhaizhou-ops",
+      "subtitle": "Switch 游戏通用壳，逐款导入",
+      "localizedDescription": "把 Switch 游戏构建后在 iOS 上原生运行的通用壳，壳与游戏分离、逐款导入。需要自己的游戏文件和 prod.keys。只跟踪正式版，鸿蒙测试包不会进来。",
+      "iconURL": "https://raw.githubusercontent.com/xingxingdcf/xingIpa/main/icons/s2arm.png",
+      "tintColor": "#DC2626",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.8.3",
+          "buildVersion": "1",
+          "date": "2026-12-14",
+          "localizedDescription": "# S2Arm v0.8.3\n\n热修版：修复 0.8.0–0.8.2 在 Windows 上出包时，部分游戏缺少提前编好的着色器的问题。\n***Hotfix: some games built on Windows with 0.8.0–0.8.2 were missing most of their precompiled shaders.***\n\n## 升级须知\n\n- **用 0.8.0、0.8.1 或 0.8.2 在 Windows 上出过包的，升级后请看一下要不要更新。** 那几版在 Windows 上出包时，部分游戏会漏掉大部分提前准备的着色器，却照样显示成功；缺的要在游戏里现编，玩的时候会更卡。也有游戏不受影响。只更新 App 补不上。iPhone / iPad 包：电脑版会在「建议更新」里列出来，照着点「更新这款」即可。更新会补上缺的着色器；个别画面第一次出现时仍可能卡一下，想连这步也补上，就重新出一次包。**安卓包不会自动提示，请重新出一次包。** 在 Mac、Linux 和 iPhone 上出的包，没有这个问题。\n  *If you built games on Windows with 0.8.0, 0.8.1 or 0.8.2, please check whether they need an update. On Windows, those versio",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm.ipa",
+          "size": 75903170,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.8.2",
+          "buildVersion": "1",
+          "date": "2026-12-13",
+          "localizedDescription": "# S2Arm v0.8.2\n\n这一版主要补齐 **iPhone 上直接出包** 漏掉的按款数据，并修复 0.8.0 / 0.8.1 里大家报得最多的出包、推送和存档问题。\n***This release mainly restores the per-game data that **building directly on iPhone** was leaving out, and fixes the packaging, install and save problems reported most in 0.8.0 / 0.8.1.***\n\n## 升级须知\n\n- **用 0.8.0 或 0.8.1 在 iPhone 上出过包的，请在手机上重新出一次。** 旧包里缺按款数据（缺陷修补、帧率、宽屏和界面布局），只更新 App 补不上，App 也不会自动提示。在电脑上出的包不受这条影响。\n  *If you built games on your iPhone with 0.8.0 or 0.8.1, please build them again on the phone. Those builds are missing per-game data (fix-ups, frame rate, widescreen and interface layout); updating",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.2/S2Arm.ipa",
+          "size": 75901048,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.8.1",
+          "buildVersion": "1",
+          "date": "2026-12-13",
+          "localizedDescription": "# S2Arm v0.8.1\n\n**iPhone 上直接出包**和 **Linux 电脑出包**（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。\n***Building packages directly on iPhone** and **building packages on a Linux PC** (iPhone / iPad packages, Android packages in Beta) have passed acceptance, and from this release the entry points are open to all players.*\n\n## 入口在哪\n\n- **iPhone 上直接出包**：先把 iPhone 上的 S2Arm 更新到 0.8.1（电脑端启动器里更新 S2Arm，或用发布页的 S2Arm.ipa 自签安装），然后在游戏库右上角齿轮的设置里点「在这台 iPhone 上出包」。\n  *Building on iPhone: first update S2Arm on your iPhone to 0.8.1 (update S2Arm from the desktop launcher, or sideload S2Arm.ipa from the release page), ",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
+          "size": 75449277,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.8.0",
+          "buildVersion": "1",
+          "date": "2026-12-13",
+          "localizedDescription": "# S2Arm v0.8.0\n\n这一版的两个重点：**iPhone 上直接出包**——在 iPhone 上就能把游戏出成包，可以中途退出接着出、切到后台照样跑；**Linux 电脑出包**——Linux 上可以出 iPhone / iPad 包和安卓包。同时修了一批开局即崩、读存档中止、补帧停摆和 Windows 出包路径过长的问题，即时存档更快更小，安卓 Vulkan 有一大批性能和正确性改进。0.7.4 只更新了安卓，Mac / Windows / iPhone 包与 0.7.3 是同一份，所以对苹果和 Windows 玩家，下面是 0.7.3 之后的全部改动。\n*Two highlights in this release: **building game packages directly on your iPhone** — you can quit and resume a build, and it keeps running in the background; and **building packages on Linux** — iPhone / iPad and Android packages can now be built on Linux. This release also fixes a batch of crash-on-start, save",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.0/S2Arm.ipa",
+          "size": 23851742,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.7.3",
+          "buildVersion": "1",
+          "date": "2026-12-08",
+          "localizedDescription": "# S2Arm v0.7.4\n\n这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。\n*This release fixes a single Android issue: in 0.7.3, sound on Android lagged noticeably behind the picture. Just update the Android app — installed games don't need to be rebuilt. Android is still in Beta.*\n\n## 修复\n\n- **安卓：声音延迟回到 0.7.2 水平**：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\n  *Android: audio latency is back to 0.7.2 levels. Since 0.7.3, audio output opened the system's power-saving path first, raising latency from about 111 ms to about",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
+          "size": 23601346,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Connect a Switch 2 Pro Controller when enabled in Settings.",
+          "NSLocalNetworkUsageDescription": "Local multiplayer: find other devices on the same Wi-Fi and join the same room.",
+          "NSMicrophoneUsageDescription": "Lets games that use the microphone (such as humming or blowing into it) hear you."
+        }
+      }
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "claration",
+      "subtitle": "本机 IPA 签名与安装工具",
+      "localizedDescription": "在 iOS 本机导入证书签名并安装 IPA 的工具，支持添加 AltStore 格式软件源。",
+      "iconURL": "https://raw.githubusercontent.com/xingxingdcf/xingIpa/main/icons/feather.png",
+      "tintColor": "#DB2777",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iO",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.9.0",
+          "buildVersion": "1",
+          "date": "2026-07-05",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended reposito",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "size": 14241853,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.2",
+          "buildVersion": "63ec47d071c188f833fd607f152b58a5bc34ab9c",
+          "date": "2026-04-22",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://gith",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
+          "size": 14242031,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.7.0",
+          "buildVersion": "1",
+          "date": "2026-04-05",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for using remote pairing on 17.4+, for 17.3 and below, use a standard pairing file.\r\n* Added more recommended sources by @CelloSerenity in https://github.com/CLARATION/Feather/pull/585\r\n* Added option to inject into all available extensions within an app by @waruhachi in https://github.com/CLARATION/Feather/pull/592\r\n\r",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
+          "size": 14154834,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2026-02-04",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Migrated codebase to use the *OS 26 SDK with help from @Nyasami.\r\n* Added Liquid Glass icon.\r\n* Added iOS 26 BackgroundTasks API for background downloads.\r\n* Added appearance options for changing library icon appearance (Light/Dark) on iOS 18.0+ with help from @hugeBlack.\r\n  * Tinting options are available on iOS 18.2+.\r\n* Add",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
+          "size": 14118478,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
