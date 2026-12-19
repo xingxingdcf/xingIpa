@@ -12,19 +12,6 @@
       "tintColor": "#3B82F6"
     },
     {
-      "assetPattern": "^LiveContainer\\+SideStore\\.ipa$",
-      "category": "utilities",
-      "description": "内置 SideStore 的 LiveContainer 二合一版，需用 Impactor / iloader 等工具首次安装。跟踪 nightly。",
-      "developerName": "LiveContainer",
-      "includePrerelease": true,
-      "name": "LiveContainer + SideStore",
-      "repo": "LiveContainer/LiveContainer",
-      "subtitle": "内置 SideStore 的 LiveContainer",
-      "tintColor": "#2563EB",
-      "enabled": false,
-      "disabledReason": "与 LiveContainer 单独版包名相同（com.kdt.livecontainer），AltStore 源里不能有两个相同包名，保留单独版；需要二合一版时把这一条启用、把单独版禁用即可切换。"
-    },
-    {
       "assetPattern": "^StikDebug-.*\\.ipa$",
       "category": "developer",
       "description": "iOS 17.4+ 本机调试器与 JIT 开启器，需要 get-task-allow 权限和配对文件。3.4.0 起回环 VPN 改用 Clash Mi（在 StikDebug 的 Settings → Set Up Loopback VPN 里下载并导入 loopback.yaml），不再需要 LocalDevVPN / sing-box MT。注意 Clash Mi 与 Tailscale 同在一台设备时不能同时开（iOS 只允许一个 VPN 隧道）。",
@@ -59,32 +46,6 @@
       "tintColor": "#DC2626"
     },
     {
-      "assetPattern": "^Seal\\.ipa$",
-      "category": "utilities",
-      "description": "iOS IPA 管理、自签、安装与续签工具。",
-      "developerName": "imylhbot",
-      "disabledReason": "Seal 没有正式 Release，靠 GitHub Actions 构建产物分发，没有可直链的 IPA，暂时无法进源；等它发 Release 或找到直链再启用。",
-      "enabled": false,
-      "includePrerelease": false,
-      "name": "Seal",
-      "repo": "imylhbot/MJorb",
-      "subtitle": "IPA 管理、自签与续签",
-      "tintColor": "#4F46E5"
-    },
-    {
-      "assetPattern": "\\.ipa$",
-      "category": "games",
-      "description": "在电脑上把 Switch 游戏构建成 iOS 应用的工具。",
-      "developerName": "LNPANDY",
-      "disabledReason": "官方 Release 只有 Mac/Windows 构建器压缩包，没有现成 iOS 壳 IPA（2026-12-20 复查 v1.5.5-rc5 仍无 IPA）；壳需自己在构建器里 Export as IPA 导出。把导出的壳 IPA 发给助手上传到本仓库 Release 后即可启用收录。",
-      "enabled": false,
-      "includePrerelease": false,
-      "name": "NX2Apple",
-      "repo": "LNPANDY/NX2Apple",
-      "subtitle": "Switch 游戏构建器（电脑端）",
-      "tintColor": "#EA580C"
-    },
-    {
       "name": "Coda",
       "repo": "Wow-CaiCai/Coda",
       "assetPattern": "^Coda-iOS-.*\\.ipa$",
@@ -95,17 +56,6 @@
       "tintColor": "#E11D48",
       "category": "entertainment",
       "iconURL": "https://raw.githubusercontent.com/Wow-CaiCai/Coda/main/docs/assets/icon.png"
-    },
-    {
-      "name": "SideKite",
-      "repo": "zhosix/sidekite",
-      "assetPattern": "^SideKite_.*\\.ipa$",
-      "includePrerelease": false,
-      "developerName": "zhosix",
-      "subtitle": "iOS 本机签名与应用管理工具",
-      "description": "全能、美观、高效的 iOS 端签名工具：本机签名、安装、续签与应用管理。包名 com.zhosix.sidekite。",
-      "tintColor": "#0EA5E9",
-      "category": "utilities"
     },
     {
       "name": "Aidoku",

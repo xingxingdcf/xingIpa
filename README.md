@@ -19,16 +19,12 @@ https://raw.githubusercontent.com/xingxingdcf/xingIpa/main/source.json
 
 | 应用 | 上游仓库 | 说明 |
 | --- | --- | --- |
-| LiveContainer | LiveContainer/LiveContainer | 跟踪 nightly（官方建议）；与内置 SideStore 版包名相同，源里只能放一个，保留单独版 |
+| LiveContainer | LiveContainer/LiveContainer | 跟踪 nightly（官方建议） |
 | StikDebug | StikDebug/StikDebug | JIT 开启器 |
 | Henge | Leviidev/Henge | iPhone / iPad 上跑 macOS |
 | S2Arm | jhaizhou-ops/S2Arm | Switch 游戏通用壳，只跟踪正式版 |
 | Coda | Wow-CaiCai/Coda | 聚合多平台的音乐播放器，只取 iOS IPA |
-| SideKite | zhosix/sidekite | iOS 本机签名与应用管理工具 |
 | Aidoku | Aidoku/Aidoku | 开源漫画阅读器，只跟踪正式版 |
-
-暂未收录：Seal（没有正式 Release，只有 Actions 构建产物，没有 IPA 直链）、
-NX2Apple（发布的是电脑端构建器，没有现成 iOS IPA）。
 
 ## 怎么更新
 
