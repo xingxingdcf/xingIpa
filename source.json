@@ -6,10 +6,10 @@
   "tintColor": "#D97706",
   "featuredApps": [
     "com.kdt.livecontainer",
-    "com.kdt.livecontainer",
     "com.SideStore.SideStore",
     "com.stik.stikdebug",
-    "com.henge.app"
+    "com.henge.app",
+    "io.s2arm.games"
   ],
   "apps": [
     {
@@ -66,109 +66,6 @@
           "localizedDescription": "# ⚠️This version ⚠️REQUIRES⚠️ SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see [3.6.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.0).\r\n\r\n- Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760  \r\n- Fixed a bug where window controls could appear behind the status bar if the app was terminated while in full-screen mode with the dock hidden. Fixes #742  \r\n-",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer.ipa",
           "size": 4232092,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.developer.healthkit",
-          "com.apple.developer.healthkit.access",
-          "com.apple.developer.healthkit.background-delivery",
-          "com.apple.developer.kernel.increased-memory-limit",
-          "com.apple.security.application-groups",
-          "get-task-allow",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NFCReaderUsageDescription": "The guest app is requesting for this permission.",
-          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
-          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
-          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
-          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
-          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
-          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
-          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
-          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
-          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
-          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
-          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
-          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
-          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
-          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
-          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
-          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
-          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
-          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
-          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
-          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
-          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
-          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
-          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
-          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
-          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
-          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
-          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
-          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
-          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
-          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
-        }
-      }
-    },
-    {
-      "name": "LiveContainer + SideStore",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer",
-      "subtitle": "内置 SideStore 的 LiveContainer",
-      "localizedDescription": "内置 SideStore 的 LiveContainer 二合一版，需用 Impactor / iloader 等工具首次安装。跟踪 nightly。",
-      "iconURL": "https://github.com/LiveContainer.png?size=256",
-      "tintColor": "#2563EB",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.8.16",
-          "buildVersion": "3.8.16",
-          "date": "2026-12-18",
-          "localizedDescription": "**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22029601,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.8.0",
-          "buildVersion": "3.8.0",
-          "date": "2026-07-17",
-          "localizedDescription": "# ⚠️This build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n# New Features\r\n\r\n## S",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa",
-          "size": 35403538,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.7.2",
-          "buildVersion": "3.7.2",
-          "date": "2026-02-27",
-          "localizedDescription": "> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (LiveContainer+SideStore.ipa), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.7.0 and adds the following features. For more information, please see [3.7.0 release note](https://github.co",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.2/LiveContainer%2BSideStore.ipa",
-          "size": 34811049,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.7.0",
-          "buildVersion": "3.7.0",
-          "date": "2026-02-19",
-          "localizedDescription": "# LiveContainer 3.7.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> We recommend installing LiveContainer + SideStore using [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\nHappy Spring Festival / Lunar New Year! After six months of development, we’re excited to release **LiveContainer 3.7.0**. This update introduces several powerful new features, including the Launch",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.7.0/LiveContainer%2BSideStore.ipa",
-          "size": 36613311,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "3.6.1",
-          "buildVersion": "3.6.1",
-          "date": "2025-08-19",
-          "localizedDescription": "# ⚠️This version ⚠️REQUIRES⚠️ SideStore 0.6.2+ / AltStore 2.2.1+ to install.\r\n>[!Note]\r\n> This a minor release that solves the following issues in version 3.6.0 and adds the following features. For more information, please see [3.6.0 release note](https://github.com/LiveContainer/LiveContainer/releases/tag/3.6.0).\r\n\r\n- Fixed an issue where symbol offset caches were not reset after an iOS update, causing crashes. Fixes #765 #757 #760  \r\n- Fixed a bug where window controls could appear behind the status bar if the app was terminated while in full-screen mode with the dock hidden. Fixes #742  \r\n-",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.6.1/LiveContainer%2BSideStore.ipa",
-          "size": 36223272,
           "minOSVersion": "15.0"
         }
       ],
