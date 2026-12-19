@@ -6,10 +6,10 @@
   "tintColor": "#D97706",
   "featuredApps": [
     "com.kdt.livecontainer",
-    "com.SideStore.SideStore",
     "com.stik.stikdebug",
     "com.henge.app",
-    "io.s2arm.games"
+    "io.s2arm.games",
+    "wow.caicai.coda"
   ],
   "apps": [
     {
@@ -116,80 +116,11 @@
       }
     },
     {
-      "name": "SideStore",
-      "bundleIdentifier": "com.SideStore.SideStore",
-      "developerName": "SideStore",
-      "subtitle": "不用电脑的侧载与续签工具",
-      "localizedDescription": "AltStore 的分支，初次设置后可在 iPhone / iPad 本机安装和刷新应用，不需要电脑。只跟踪正式版。",
-      "iconURL": "https://github.com/SideStore.png?size=256",
-      "tintColor": "#7C3AED",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.7.0-20260911.328+6032424a",
-          "buildVersion": "0700",
-          "date": "2026-09-15",
-          "localizedDescription": "## Build Info\r\n\r\nBuilt at (UTC): `Fri Sep 11 21:25:58 2026`\r\nBuilt at (UTC date): `2026-09-11`\r\nCommit SHA: `6032424a0e56c1c319762e786099bdd9186a238b`\r\nVersion: `0.7.0-20260911.328+6032424a`\r\n\r\n#### What's Changed:\r\n- **fixes for 503 during sign-in**: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\r\n\r\n#### Full Changelog: [0.6.4...0.7.0-alpha](https://github.com/SideStore/SideStore/compare/0.6.4...0.7.0-alpha)",
-          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
-          "size": 27770821,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.6.4",
-          "buildVersion": "0604",
-          "date": "2026-09-09",
-          "localizedDescription": "# :x: DO NOT USE SIGN-IN IS BROKEN ON 0.6.4 AND BEFORE\r\n\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Wed Sep 09 17:59:46 2026`\r\nBuilt at (UTC date): `2026-09-09`\r\nCommit SHA: `f93a95c079057090bea355453ef24f6e8668dfa9`\r\nVersion: `0.6.4`\r\n\r\n#### What's Changed:\r\n- **Developer Portal in Settings**: Manage your Apple Developer App IDs, Provisioning Profiles, Certificates, Devices, and App Groups directly inside the app for both paid and free team types.\r\n- **Manual Profile Creation**: Paid developer accounts can now create manual profiles on app without having to reach developer portal.\r\n- **Certificate ",
-          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.4/SideStore.ipa",
-          "size": 27609918,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.6.3",
-          "buildVersion": "0603",
-          "date": "2026-05-05",
-          "localizedDescription": "# ⚠️**Please Reinstall With [iloader](https://iloader.app/)**⚠️\r\nIf you have updated to iOS 26.4+ and are receiving VPN errors.\r\n## What's Changed\r\n* Small fixes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1020\r\n* Fix expired Discord link in README.md by @Or3nges in https://github.com/SideStore/SideStore/pull/1101\r\n* Update error codes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1078\r\n* LocalDevVPN by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1126\r\n* Sources: Update/Remove Sources from Trusted Sources by @CelloSerenity in https://gi",
-          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
-          "size": 28632252,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.6.2",
-          "buildVersion": "0602",
-          "date": "2025-07-01",
-          "localizedDescription": "## Build Info\r\nBuilt at (UTC): `Tue Jul  1 01:20:17 2025`\r\nBuilt at (UTC date): `2025-07-01`\r\nCommit SHA: `685d9567752c6b7396304f8b64f0f713f52cf936`\r\nVersion: `0.6.2`\r\n\r\n## What's Changed\r\n* Rebase 2.0 wip by @nythepegasus in https://github.com/SideStore/SideStore/pull/794\r\n* [Refresh]: Remove install stuffs from refresh since in refresh should only renew provisioning profiles by @mahee96 in https://github.com/SideStore/SideStore/pull/846\r\n* [Settings]: Fix: DisableAppLimit switch reverting back to off state even if on iOS where sparseRestore is not patched yet by @mahee96 in https://github.co",
-          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.2/SideStore.ipa",
-          "size": 28873303,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.6.1",
-          "buildVersion": "0601",
-          "date": "2025-04-09",
-          "localizedDescription": "## Changelog\r\n\r\nIt's spring already? Here's a new update that should fix migration issues from 0.5.9/0.5.10 and an expiration bug. Happy sideloading!\r\n\r\n## Build Info\r\n\r\nBuilt at (UTC): `Wed Apr  9 05:11:28 2025`\r\nBuilt at (UTC date): `2025-04-09`\r\nCommit SHA: `2b71c36ace946bdcc39fe02918a0da71ff91016c`\r\nVersion: `0.6.1`\r\n\r\n## What's Changed\r\n* fix: typo in hasUpdate comparison by @l2dy in https://github.com/SideStore/SideStore/pull/900\r\n* Update SettingsViewController.swift by @neoarz in https://github.com/SideStore/SideStore/pull/915\r\n* Fixes for migration issues when migrating from 0.5.9 to ",
-          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.1/SideStore.ipa",
-          "size": 26436952,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "aps-environment",
-          "com.apple.developer.siri",
-          "com.apple.security.application-groups",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "SideStore can use local network access to discover Bonjour (mDNS) services on your network. This is not required for core functionality."
-        }
-      }
-    },
-    {
       "name": "StikDebug",
       "bundleIdentifier": "com.stik.stikdebug",
       "developerName": "StikDebug",
       "subtitle": "本机调试器 / JIT 开启器",
-      "localizedDescription": "iOS 17.4+ 本机调试器与 JIT 开启器，需要 get-task-allow 权限和配对文件。3.3.0 起改用 sing-box MT 回环，不再需要 LocalDevVPN。",
+      "localizedDescription": "iOS 17.4+ 本机调试器与 JIT 开启器，需要 get-task-allow 权限和配对文件。3.4.0 起回环 VPN 改用 Clash Mi（在 StikDebug 的 Settings → Set Up Loopback VPN 里下载并导入 loopback.yaml），不再需要 LocalDevVPN / sing-box MT。注意 Clash Mi 与 Tailscale 同在一台设备时不能同时开（iOS 只允许一个 VPN 隧道）。",
       "iconURL": "https://github.com/StikDebug.png?size=256",
       "tintColor": "#059669",
       "category": "developer",
@@ -256,7 +187,7 @@
       "developerName": "Leviidev",
       "subtitle": "在 iPhone / iPad 上跑 macOS",
       "localizedDescription": "在 iPhone / iPad 上运行 macOS 的模拟器，自研 JIT / MMU。需要 iOS 17+、A14 / M1 或更新芯片和约 43GB 空间，大内存需要 increased-memory-limit 权限。",
-      "iconURL": "https://github.com/Leviidev.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png",
       "tintColor": "#0F766E",
       "category": "utilities",
       "screenshots": [],
@@ -371,65 +302,184 @@
       }
     },
     {
-      "name": "Feather",
-      "bundleIdentifier": "thewonderofyou.Feather",
-      "developerName": "claration",
-      "subtitle": "本机 IPA 签名与安装工具",
-      "localizedDescription": "在 iOS 本机导入证书签名并安装 IPA 的工具，支持添加 AltStore 格式软件源。",
-      "iconURL": "https://raw.githubusercontent.com/xingxingdcf/xingIpa/main/icons/feather.png",
-      "tintColor": "#DB2777",
-      "category": "utilities",
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "聚合网易云/QQ/酷狗等平台的音乐播放器",
+      "localizedDescription": "原生 SwiftUI 音乐客户端，一个界面搜播网易云音乐、QQ音乐、酷狗、汽水、波点多平台，灰歌自动换源，支持歌词与下载。iOS/iPadOS 16+，未签名 IPA 需自签安装。",
+      "iconURL": "https://github.com/Wow-CaiCai.png?size=256",
+      "tintColor": "#E11D48",
+      "category": "entertainment",
       "screenshots": [],
       "versions": [
         {
-          "version": "2.10.0",
-          "buildVersion": "2.10.0",
-          "date": "2026-12-09",
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iO",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
-          "size": 14207944,
+          "version": "0.1.7",
+          "buildVersion": "102",
+          "date": "2026-12-14",
+          "localizedDescription": "### 新增\r\n\r\n- 登录窗口支持「短信验证码」与「网页登录」。\r\n- 新增实验性功能「动态封面」（仅 iPhone竖屏，默认关闭，在设置 ›「通用」中开启）：按歌名、歌手与专辑名在 Apple Music 网页匹配动态封面。\r\n\r\n### 改进\r\n\r\n- Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。\r\n- iOS 18 以上统一迷你播放栏与打开播放页的缩放转场。\r\n\r\n### 修复\r\n\r\n- 修复 Mac 切换输出设备问题。\r\n- 修复 iOS 18 上音乐库快捷入口反复重新布局，导致应用持续占满 CPU 的问题。\r\n- 修复 iOS 18 竖屏打开或收起播放页时，从屏幕中央而不是迷你播放栏缩放的问题。\r\n- 修复 iOS 26 横屏收起播放页时，迷你播放栏先闪现白色底的问题。\r\n- 修复 iPhone 横屏启动时底部标签栏可能没有隐藏的问题。\r\n- 修复歌手页、专辑页等横向货架中，标题为两行的卡片上下被裁切的问题。\r\n- 修复 Mac 上鼠标悬停首页卡片时，放大的封面上下边缘被切平的问题。",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
           "minOSVersion": "16.0"
         },
         {
-          "version": "2.9.0",
-          "buildVersion": "1",
-          "date": "2026-07-05",
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended reposito",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-          "size": 14241853,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.8.2",
-          "buildVersion": "63ec47d071c188f833fd607f152b58a5bc34ab9c",
-          "date": "2026-04-22",
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://gith",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.8.2/Feather.ipa",
-          "size": 14242031,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.7.0",
-          "buildVersion": "1",
-          "date": "2026-04-05",
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for using remote pairing on 17.4+, for 17.3 and below, use a standard pairing file.\r\n* Added more recommended sources by @CelloSerenity in https://github.com/CLARATION/Feather/pull/585\r\n* Added option to inject into all available extensions within an app by @waruhachi in https://github.com/CLARATION/Feather/pull/592\r\n\r",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.7.0/Feather.ipa",
-          "size": 14154834,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "2.6.0",
-          "buildVersion": "1",
-          "date": "2026-02-04",
-          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [PlumeImpactor](https://github.com/khcrysalis/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Migrated codebase to use the *OS 26 SDK with help from @Nyasami.\r\n* Added Liquid Glass icon.\r\n* Added iOS 26 BackgroundTasks API for background downloads.\r\n* Added appearance options for changing library icon appearance (Light/Dark) on iOS 18.0+ with help from @hugeBlack.\r\n  * Tinting options are available on iOS 18.2+.\r\n* Add",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.6.0/Feather.ipa",
-          "size": 14118478,
+          "version": "0.1.6",
+          "buildVersion": "101",
+          "date": "2026-12-12",
+          "localizedDescription": "### 新增\r\n\r\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\r\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\r\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\r\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\r\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\r\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\r\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+          "size": 11041413,
           "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于将听歌报告图片存储到照片。"
+        }
+      }
+    },
+    {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "developerName": "zhosix",
+      "subtitle": "iOS 本机签名与应用管理工具",
+      "localizedDescription": "全能、美观、高效的 iOS 端签名工具：本机签名、安装、续签与应用管理。包名 com.zhosix.sidekite。",
+      "iconURL": "https://github.com/zhosix.png?size=256",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.2.8",
+          "buildVersion": "20261219",
+          "date": "2026-12-18",
+          "localizedDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
+          "size": 61747465,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.2.7",
+          "buildVersion": "20261218",
+          "date": "2026-12-18",
+          "localizedDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.7/SideKite_2.2.7.ipa",
+          "size": 61455090,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.2.6",
+          "buildVersion": "20261210",
+          "date": "2026-12-10",
+          "localizedDescription": "## What's New\r\n\r\n1. Adds version downgrading and decryption (dumping) for delisted App Store apps\r\n2. Deeply refines and upgrades Kite Assistant to handle and manage everything—including direct device control—so even beginners can master SideKite's powerful features\r\n3. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\r\n\r\nTips: Delisted LocalDevVPN can be downloaded directly from Purchased Apps in SideKite (without decryption) and installed directly without signing, or shared with others who can import it on SideKit",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.6/SideKite_2.2.6.ipa",
+          "size": 58283977,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.2.5",
+          "buildVersion": "20261207",
+          "date": "2026-12-07",
+          "localizedDescription": "## What's New\r\n\r\n1. Adds version downgrading and decryption (dumping) for App Store and TestFlight apps\r\n2. Adds Kite Assistant (AI Agent) to manage and handle everything, including taking direct control of your device, so beginners can make full use of SideKite's powerful features\r\n3. Adds a built-in official software source\r\n4. A wide range of refinements and fixes across features, details, and the overall experience for greater efficiency\r\n\r\n## 更新日志\r\n\r\n1. 新增App Store和TestFlight的app版本降级和解密（脱壳）功能\r\n2. 新增小鸢助手（Ai Agent），管控处理一切，包括直接接管设备，新手也能玩转sidekite强大功能\r\n3. 新增内置官方软件源\r\n4. 一系列问题、功能、细节和体验等优化和修复，体验",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.5/SideKite_2.2.5.ipa",
+          "size": 52719566,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.2.2",
+          "buildVersion": "20261121",
+          "date": "2026-11-21",
+          "localizedDescription": "## What's New\r\n\r\nFixed Apple ID sign-in issues and other bug fixes.\r\n\r\n## 更新日志\r\n\r\n修复Apple ID登录问题和其他一些问题",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.2/SideKite_2.2.2.ipa",
+          "size": 41101914,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "SideKite uses the local network for device pairing, HTTP, WebDAV, nearby file transfer, and local OTA installation.",
+          "NSMicrophoneUsageDescription": "SideKite uses the microphone when you choose voice input in the assistant.",
+          "NSPhotoLibraryAddUsageDescription": "SideKite 需要将收款二维码保存到相册，以便您在微信扫一扫中从相册选择完成付款。",
+          "NSSpeechRecognitionUsageDescription": "SideKite uses speech recognition to transcribe your voice requests in the assistant."
+        }
+      }
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "开源漫画阅读器",
+      "localizedDescription": "免费开源漫画阅读应用，支持本地文件与自建 Komga/Kavita/Suwayomi 服务器、下载与阅读进度同步。只跟踪正式版，不用 nightly。",
+      "iconURL": "https://raw.githubusercontent.com/xingxingdcf/xingIpa/main/icons/aidoku.png",
+      "tintColor": "#7C3AED",
+      "category": "books",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.9.1",
+          "buildVersion": "2",
+          "date": "2026-11-30",
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9",
+          "buildVersion": "4",
+          "date": "2026-10-16",
+          "localizedDescription": "A small build update for 0.9 with a number of bug fixes.\r\n\r\n- Fixed some pages not loading in webtoon reader\r\n- Improved webtoon reader memory usage (hopefully fixes crash after reading multiple chapters)\r\n- Fixed crash when searching anywhere in the macOS app\r\n- Various other bug fixes",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
+          "size": 14753154,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9",
+          "buildVersion": "3",
+          "date": "2026-09-03",
+          "localizedDescription": "- OCR dictionary support (iOS 18+): import Yomitan-compatible dictionaries in the app and look up words while reading.\r\n- Suwayomi built-in source: read and track from a Suwayomi instance, just like Komga and Kavita.\r\n- Auto scroll for webtoon reader: enable and press the play button to scroll without touching your device.\r\n- Fixed CloudFlare handling: CloudFlare issues that caused external sources to break should be resolved.\r\n- Overall performance improvements: the library loads much faster (@Amqx), and the webtoon reader was improved.\r\n- Source stability fixes and disable option: the issue ",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9/Aidoku.ipa",
+          "size": 14731108,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.8.4",
+          "buildVersion": "1",
+          "date": "2026-07-03",
+          "localizedDescription": "- Fixes for iOS 27: fixed settings pages freezing the app, along with other minor visual issues.\r\n- Improved backup restore time: restores should now take seconds instead of minutes. (@Amqx)\r\n- Failed download page retrying: less chance of missing pages in downloaded chapters from sources with aggressive rate limits. (@pxseu)\r\n- New chapter notifications (experimental): when Aidoku refreshes in the background, notification(s) of new chapters should be sent if enabled. (@Zareix)\r\n- Various other bug fixes and small features: see [the website](<https://aidoku.app/release-notes/>) for a more comp",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.4/Aidoku.ipa",
+          "size": 10136987,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.8.3",
+          "buildVersion": "3",
+          "date": "2026-05-18",
+          "localizedDescription": "- New migration flow: view series details and optionally copy data instead of completely migrating.\r\n- Kavita API key login: in addition to OIDC and basic auth, use an API key if it works better for you.\r\n- Continuous with gaps reading mode: like the Webtoon mode, but with gaps between pages.\r\n- Fixed tracker search bar: should show again on iOS 26.4+.\r\n- Improved double page reader: new page offset setting and double page handling fixes.\r\n- Various other bug fixes and small features: see [the website](<https://aidoku.app/release-notes/>) for a more complete list.",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.3/Aidoku.ipa",
+          "size": 9287296,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.icloud-container-development-container-identifiers",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.user-fonts",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Aidoku needs FaceID permissions for user-defined settings",
+          "NSLocalNetworkUsageDescription": "Aidoku needs permission to connect to local Komga and Kavita servers",
+          "NSPhotoLibraryUsageDescription": "Aidoku needs permission to save pages in your photo library"
+        }
       }
     }
   ],
