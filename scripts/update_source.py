@@ -206,8 +206,11 @@ def build_app(cfg, repo_full):
         raise RuntimeError(f"no matching IPA release found for {cfg['repo']}")
 
     owner = cfg["repo"].split("/")[0]
-    icon_url = f"https://github.com/{owner}.png?size=256"
-    if icon_data:
+    # A config iconURL (e.g. the project's official icon) wins over the
+    # extracted IPA icon and the GitHub-owner-avatar fallback. The fallback
+    # is a personal avatar for single-author repos, not the app icon.
+    icon_url = cfg.get("iconURL") or f"https://github.com/{owner}.png?size=256"
+    if icon_data and not cfg.get("iconURL"):
         slug = slugify(cfg["name"])
         os.makedirs(os.path.join(ROOT, "icons"), exist_ok=True)
         with open(os.path.join(ROOT, "icons", f"{slug}.png"), "wb") as f:

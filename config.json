@@ -25,20 +25,9 @@
       "disabledReason": "与 LiveContainer 单独版包名相同（com.kdt.livecontainer），AltStore 源里不能有两个相同包名，保留单独版；需要二合一版时把这一条启用、把单独版禁用即可切换。"
     },
     {
-      "assetPattern": "^SideStore\\.ipa$",
-      "category": "utilities",
-      "description": "AltStore 的分支，初次设置后可在 iPhone / iPad 本机安装和刷新应用，不需要电脑。只跟踪正式版。",
-      "developerName": "SideStore",
-      "includePrerelease": false,
-      "name": "SideStore",
-      "repo": "SideStore/SideStore",
-      "subtitle": "不用电脑的侧载与续签工具",
-      "tintColor": "#7C3AED"
-    },
-    {
       "assetPattern": "^StikDebug-.*\\.ipa$",
       "category": "developer",
-      "description": "iOS 17.4+ 本机调试器与 JIT 开启器，需要 get-task-allow 权限和配对文件。3.3.0 起改用 sing-box MT 回环，不再需要 LocalDevVPN。",
+      "description": "iOS 17.4+ 本机调试器与 JIT 开启器，需要 get-task-allow 权限和配对文件。3.4.0 起回环 VPN 改用 Clash Mi（在 StikDebug 的 Settings → Set Up Loopback VPN 里下载并导入 loopback.yaml），不再需要 LocalDevVPN / sing-box MT。注意 Clash Mi 与 Tailscale 同在一台设备时不能同时开（iOS 只允许一个 VPN 隧道）。",
       "developerName": "StikDebug",
       "includePrerelease": false,
       "name": "StikDebug",
@@ -51,6 +40,7 @@
       "category": "utilities",
       "description": "在 iPhone / iPad 上运行 macOS 的模拟器，自研 JIT / MMU。需要 iOS 17+、A14 / M1 或更新芯片和约 43GB 空间，大内存需要 increased-memory-limit 权限。",
       "developerName": "Leviidev",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png",
       "includePrerelease": false,
       "name": "Henge",
       "repo": "Leviidev/Henge",
@@ -67,17 +57,6 @@
       "repo": "jhaizhou-ops/S2Arm",
       "subtitle": "Switch 游戏通用壳，逐款导入",
       "tintColor": "#DC2626"
-    },
-    {
-      "assetPattern": "^Feather\\.ipa$",
-      "category": "utilities",
-      "description": "在 iOS 本机导入证书签名并安装 IPA 的工具，支持添加 AltStore 格式软件源。",
-      "developerName": "claration",
-      "includePrerelease": false,
-      "name": "Feather",
-      "repo": "claration/Feather",
-      "subtitle": "本机 IPA 签名与安装工具",
-      "tintColor": "#DB2777"
     },
     {
       "assetPattern": "^Seal\\.ipa$",
@@ -97,13 +76,46 @@
       "category": "games",
       "description": "在电脑上把 Switch 游戏构建成 iOS 应用的工具。",
       "developerName": "LNPANDY",
-      "disabledReason": "NX2Apple 发布的是 Mac / Windows 构建器，没有现成的 iOS IPA，壳要自己构建导出，所以不进源。",
+      "disabledReason": "官方 Release 只有 Mac/Windows 构建器压缩包，没有现成 iOS 壳 IPA（2026-12-20 复查 v1.5.5-rc5 仍无 IPA）；壳需自己在构建器里 Export as IPA 导出。把导出的壳 IPA 发给助手上传到本仓库 Release 后即可启用收录。",
       "enabled": false,
       "includePrerelease": false,
       "name": "NX2Apple",
       "repo": "LNPANDY/NX2Apple",
       "subtitle": "Switch 游戏构建器（电脑端）",
       "tintColor": "#EA580C"
+    },
+    {
+      "name": "Coda",
+      "repo": "Wow-CaiCai/Coda",
+      "assetPattern": "^Coda-iOS-.*\\.ipa$",
+      "includePrerelease": false,
+      "developerName": "Wow-CaiCai",
+      "subtitle": "聚合网易云/QQ/酷狗等平台的音乐播放器",
+      "description": "原生 SwiftUI 音乐客户端，一个界面搜播网易云音乐、QQ音乐、酷狗、汽水、波点多平台，灰歌自动换源，支持歌词与下载。iOS/iPadOS 16+，未签名 IPA 需自签安装。",
+      "tintColor": "#E11D48",
+      "category": "entertainment"
+    },
+    {
+      "name": "SideKite",
+      "repo": "zhosix/sidekite",
+      "assetPattern": "^SideKite_.*\\.ipa$",
+      "includePrerelease": false,
+      "developerName": "zhosix",
+      "subtitle": "iOS 本机签名与应用管理工具",
+      "description": "全能、美观、高效的 iOS 端签名工具：本机签名、安装、续签与应用管理。包名 com.zhosix.sidekite。",
+      "tintColor": "#0EA5E9",
+      "category": "utilities"
+    },
+    {
+      "name": "Aidoku",
+      "repo": "Aidoku/Aidoku",
+      "assetPattern": "^Aidoku\\.ipa$",
+      "includePrerelease": false,
+      "developerName": "Aidoku",
+      "subtitle": "开源漫画阅读器",
+      "description": "免费开源漫画阅读应用，支持本地文件与自建 Komga/Kavita/Suwayomi 服务器、下载与阅读进度同步。只跟踪正式版，不用 nightly。",
+      "tintColor": "#7C3AED",
+      "category": "books"
     }
   ],
   "source": {
