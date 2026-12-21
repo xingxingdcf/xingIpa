@@ -245,6 +245,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.8.4",
+          "buildVersion": "1",
+          "date": "2026-12-21",
+          "localizedDescription": "# S2Arm v0.8.4\n\n这一版主要是修复和体验改进：安卓可以两只手柄分给两个玩家、导入金手指 zip 和其他工具的存档；iPhone / iPad 显存紧张时停住的情况减少；电脑端出包的报错更清楚，Windows 出 iPhone 包的几处缺漏补上了。\n*This release is mostly fixes and quality-of-life improvements: on Android you can give two controllers to two players and import cheat zips and saves from other tools; iPhone / iPad freezes when graphics memory runs low happen less often; build errors on desktop are clearer, and several gaps in iPhone builds made on Windows are fixed.*\n\n## 升级须知\n\n- **Windows 上出过 iPhone / iPad 包、而游戏文件夹名或 Windows 用户名里有空格、中文或全角字符的**：旧版出的包少编了一步随包画面管线，第一次遇到的画面会卡一下。用 0.8.4 重新出一次包就能补上；出包时",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+          "size": 76234273,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.8.3",
           "buildVersion": "1",
           "date": "2026-12-14",
@@ -278,15 +287,6 @@
           "localizedDescription": "# S2Arm v0.8.0\n\n这一版的两个重点：**iPhone 上直接出包**——在 iPhone 上就能把游戏出成包，可以中途退出接着出、切到后台照样跑；**Linux 电脑出包**——Linux 上可以出 iPhone / iPad 包和安卓包。同时修了一批开局即崩、读存档中止、补帧停摆和 Windows 出包路径过长的问题，即时存档更快更小，安卓 Vulkan 有一大批性能和正确性改进。0.7.4 只更新了安卓，Mac / Windows / iPhone 包与 0.7.3 是同一份，所以对苹果和 Windows 玩家，下面是 0.7.3 之后的全部改动。\n*Two highlights in this release: **building game packages directly on your iPhone** — you can quit and resume a build, and it keeps running in the background; and **building packages on Linux** — iPhone / iPad and Android packages can now be built on Linux. This release also fixes a batch of crash-on-start, save",
           "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.0/S2Arm.ipa",
           "size": 23851742,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.7.3",
-          "buildVersion": "1",
-          "date": "2026-12-08",
-          "localizedDescription": "# S2Arm v0.7.4\n\n这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。\n*This release fixes a single Android issue: in 0.7.3, sound on Android lagged noticeably behind the picture. Just update the Android app — installed games don't need to be rebuilt. Android is still in Beta.*\n\n## 修复\n\n- **安卓：声音延迟回到 0.7.2 水平**：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\n  *Android: audio latency is back to 0.7.2 levels. Since 0.7.3, audio output opened the system's power-saving path first, raising latency from about 111 ms to about",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
-          "size": 23601346,
           "minOSVersion": "18.0"
         }
       ],
