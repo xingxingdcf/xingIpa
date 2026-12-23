@@ -245,6 +245,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.8.5",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "localizedDescription": "# S2Arm v0.8.5\n\n热修：修好 0.8.4 引入的六个问题——iPhone / iPad 上部分游戏运行中途闪退；安卓上部分手机每次进游戏都要重新准备画面、导致卡顿；安卓上部分游戏开场黑屏、进游戏后画面过曝；安卓上部分大型 3D 游戏整屏发白、雾和曝光不对；Windows 电脑端出安卓包、iPhone 包失败；电脑端同一款游戏第二次出包失败；另外修好安卓上部分 Switch 2 游戏开局报错、进不了游戏的问题。安卓更新 S2Arm App 即可，已经出好的游戏包不用重新出；电脑端更新 S2Arm 即可。iPhone / iPad：更新后请重新安装游戏到手机。\n*Hotfix for six problems introduced in 0.8.4: on iPhone / iPad some games crashed partway through play; on some Android phones the graphics had to be prepared again every time a game was started, causing stutter; on Android some games showed a black screen at the start and an over-exposed picture in game; on A",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa",
+          "size": 76236687,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.8.4",
           "buildVersion": "1",
           "date": "2026-12-21",
@@ -278,15 +287,6 @@
           "localizedDescription": "# S2Arm v0.8.1\n\n**iPhone 上直接出包**和 **Linux 电脑出包**（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。\n***Building packages directly on iPhone** and **building packages on a Linux PC** (iPhone / iPad packages, Android packages in Beta) have passed acceptance, and from this release the entry points are open to all players.*\n\n## 入口在哪\n\n- **iPhone 上直接出包**：先把 iPhone 上的 S2Arm 更新到 0.8.1（电脑端启动器里更新 S2Arm，或用发布页的 S2Arm.ipa 自签安装），然后在游戏库右上角齿轮的设置里点「在这台 iPhone 上出包」。\n  *Building on iPhone: first update S2Arm on your iPhone to 0.8.1 (update S2Arm from the desktop launcher, or sideload S2Arm.ipa from the release page), ",
           "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
           "size": 75449277,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.8.0",
-          "buildVersion": "1",
-          "date": "2026-12-13",
-          "localizedDescription": "# S2Arm v0.8.0\n\n这一版的两个重点：**iPhone 上直接出包**——在 iPhone 上就能把游戏出成包，可以中途退出接着出、切到后台照样跑；**Linux 电脑出包**——Linux 上可以出 iPhone / iPad 包和安卓包。同时修了一批开局即崩、读存档中止、补帧停摆和 Windows 出包路径过长的问题，即时存档更快更小，安卓 Vulkan 有一大批性能和正确性改进。0.7.4 只更新了安卓，Mac / Windows / iPhone 包与 0.7.3 是同一份，所以对苹果和 Windows 玩家，下面是 0.7.3 之后的全部改动。\n*Two highlights in this release: **building game packages directly on your iPhone** — you can quit and resume a build, and it keeps running in the background; and **building packages on Linux** — iPhone / iPad and Android packages can now be built on Linux. This release also fixes a batch of crash-on-start, save",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.0/S2Arm.ipa",
-          "size": 23851742,
           "minOSVersion": "18.0"
         }
       ],
