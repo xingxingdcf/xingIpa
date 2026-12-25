@@ -245,6 +245,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.8.6",
+          "buildVersion": "1",
+          "date": "2026-12-25",
+          "localizedDescription": "# S2Arm v0.8.6\n\n热修：修好三个问题，并调整了 Apple ID 登录——iPhone / iPad 上部分游戏运行中途闪退；电脑端出安卓包时，着色器库一个都编不出来的游戏整单失败、包出不来；Windows 电脑端出包失败后，后台残留进程继续占用内存和磁盘；另外调整了电脑端用 Apple ID 登录（安装到 iPhone）的行为。电脑端更新 S2Arm 即可。iPhone / iPad：更新后请重新安装游戏到手机。\n*Hotfix for three problems, plus an adjustment to Apple ID sign-in: on iPhone / iPad some games crashed partway through play; when packing an Android package on the computer, a game whose shader library could not be built at all failed the whole pack and no package came out; on Windows, after a failed pack, leftover background processes kept using memory and disk; and Apple ID sig",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.6/S2Arm.ipa",
+          "size": 76236666,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.8.5",
           "buildVersion": "1",
           "date": "2026-12-22",
@@ -278,15 +287,6 @@
           "localizedDescription": "# S2Arm v0.8.2\n\n这一版主要补齐 **iPhone 上直接出包** 漏掉的按款数据，并修复 0.8.0 / 0.8.1 里大家报得最多的出包、推送和存档问题。\n***This release mainly restores the per-game data that **building directly on iPhone** was leaving out, and fixes the packaging, install and save problems reported most in 0.8.0 / 0.8.1.***\n\n## 升级须知\n\n- **用 0.8.0 或 0.8.1 在 iPhone 上出过包的，请在手机上重新出一次。** 旧包里缺按款数据（缺陷修补、帧率、宽屏和界面布局），只更新 App 补不上，App 也不会自动提示。在电脑上出的包不受这条影响。\n  *If you built games on your iPhone with 0.8.0 or 0.8.1, please build them again on the phone. Those builds are missing per-game data (fix-ups, frame rate, widescreen and interface layout); updating",
           "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.2/S2Arm.ipa",
           "size": 75901048,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.8.1",
-          "buildVersion": "1",
-          "date": "2026-12-13",
-          "localizedDescription": "# S2Arm v0.8.1\n\n**iPhone 上直接出包**和 **Linux 电脑出包**（iPhone / iPad 包、安卓包 Beta）已通过验收，本版起向所有玩家开放入口。\n***Building packages directly on iPhone** and **building packages on a Linux PC** (iPhone / iPad packages, Android packages in Beta) have passed acceptance, and from this release the entry points are open to all players.*\n\n## 入口在哪\n\n- **iPhone 上直接出包**：先把 iPhone 上的 S2Arm 更新到 0.8.1（电脑端启动器里更新 S2Arm，或用发布页的 S2Arm.ipa 自签安装），然后在游戏库右上角齿轮的设置里点「在这台 iPhone 上出包」。\n  *Building on iPhone: first update S2Arm on your iPhone to 0.8.1 (update S2Arm from the desktop launcher, or sideload S2Arm.ipa from the release page), ",
-          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.1/S2Arm.ipa",
-          "size": 75449277,
           "minOSVersion": "18.0"
         }
       ],
