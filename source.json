@@ -24,12 +24,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "3.8.16",
-          "buildVersion": "3.8.16",
-          "date": "2026-12-18",
-          "localizedDescription": "**Commit:** [8db91242de6e8aba139bbb97dcd897dc7ea6294b](https://github.com/LiveContainer/LiveContainer/commit/8db91242de6e8aba139bbb97dcd897dc7ea6294b)\n**Message:** Fix #1797, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/50333973155/attempts/1).",
+          "version": "3.8.18",
+          "buildVersion": "3.8.18",
+          "date": "2026-12-27",
+          "localizedDescription": "**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\n**Message:** allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 3073366,
+          "size": 3088770,
           "minOSVersion": "15.0"
         },
         {
